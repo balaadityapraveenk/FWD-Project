@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="registration.css">
+</head>
+<body>
+
+    <nav>
+        <a href="aboutus.html">About Us</a>
+        <a href="contactus.css">Contact Us</a>
+        <a href="signin.html">Sign In</a>
+    </nav>
+
+    <h1>Registration Form</h1>
+
+    <div class="form-container">
+        <form action="home.html" method="post">
+
+            <label>Student Name</label>
+            <input type="text" name="username" placeholder="Enter Username" required>
+
+            <label>Password</label>
+            <input type="password" name="password" placeholder="Enter Password" required>
+
+            <label>Gender</label>
+            <input type="radio" name="gender" value="male" required> Male
+            <input type="radio" name="gender" value="female"> Female
+
+            <label>Date of Birth</label>
+            <input type="date" name="dob" required>
+
+            <label>Phone Number</label>
+            <input type="tel" name="phone" placeholder="Enter Phone Number" required>
+
+            <label>Email</label>
+            <input type="email" name="email" placeholder="Enter Email" required>
+
+            <label>Branch</label>
+            <input type="radio" name="branch" value="cse" required> CSE <br>
+            <input type="radio" name="branch" value="csit"> CS & IT <br>
+            <input type="radio" name="branch" value="aids"> AI & DS
+
+            <label>Profession</label>
+            <input type="radio" name="profession" value="teacher" required> Teacher <br>
+            <input type="radio" name="profession" value="student"> Student
+
+            <label>Courses</label>
+            <input type="checkbox" name="course" value="java"> Java <br>
+            <input type="checkbox" name="course" value="html"> HTML <br>
+            <input type="checkbox" name="course" value="ds"> Data Structures <br>
+            <input type="checkbox" name="course" value="os"> Operating Systems
+
+            <label>Specialization</label>
+            <select name="specialization" required>
+                <option value="">Select</option>
+                <option value="cyber_security">Cyber Security</option>
+                <option value="artificial_intelligence">Artificial Intelligence</option>
+                <option value="data_science">Data Science</option>
+            </select>
+
+            <br><br>
+            <button type="submit">Register</button>
+
+        </form>
+    </div>
+
+</body>
+</html>
